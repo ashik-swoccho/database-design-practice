@@ -151,7 +151,7 @@ The result is sorted by revenue (highest first). Events with the same revenue ar
 ---
 
 ## Viva Video
-Viva video link: `https://drive.google.com/drive/u/0/folders/13QfkcCe0f6PJQuFgUWjqQkSW9ObTTB-u`
+Viva video link: ( https://drive.google.com/drive/u/0/folders/13QfkcCe0f6PJQuFgUWjqQkSW9ObTTB-u )
 
 ---
 
